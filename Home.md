@@ -13,33 +13,40 @@ As IT Pro's transition to DevOps futures there is a lot of Development practices
 For this first challenge because there are prizes involved from the event, only those who attended are eligible to win. However, we are planning to open this out to everyone starting in December and highly encourage anyone, especially beginners, to get involved. We will have prizes along the way too!
 
 ## How do I play?
-1. Come up with an idea of what you want to add to the code - it really doesn't matter, it could be comment based help, another parameter, whatever you want.
-2. Create a Fork of the Project.
-3. Create a Pull Request - that's right! Before you have written any code, create a Pull Request and start a discussion thread on what you plan to add and how. This enables others to see what you're already planning to do so that when they Fork and start editing they can also make sure that they aren't going to create Merge Conflicts (when people add conflicting stuff to the code) and that they aren't overlapping or being overlapped.
-4. Once we have discussed, add your code to the project - here is where you use the Elegant Code practices and can add some Pester Tests if you want.
-5. We review the code (we don't really care about the code itself, the purpose of the exercise is collaborative discussion) and accept the Pull Request, merging your code into the function.
-6. That's it!
+1. Set up a GitHub Account and download the GitHub Desktop App
+2. Come up with an idea of what you want to add to the code - it really doesn't matter, it could be comment based help, another parameter, whatever you want.
+3. Create a Fork of the Project.
+4. Create a Pull Request - that's right! Before you have written any code, create a Pull Request and start a discussion thread on what you plan to add and how. This enables others to see what you're already planning to do so that when they Fork and start editing they can also make sure that they aren't going to create Merge Conflicts (when people add conflicting stuff to the code) and that they aren't overlapping or being overlapped.
+5. Once we have discussed, add your code to the project - here is where you use the Elegant Code practices and can add some Pester Tests if you want.
+6. We review the code (we don't really care about the code itself, the purpose of the exercise is collaborative discussion) and accept the Pull Request, merging your code into the function.
+7. That's it!
 
 You can add as many features as you want, you can make one update or multiple updates, multiple are more than welcome because it is practice, practice, practice! We will then review the whole project and award the prizes.
 
 ## What can I win?
 We have:
-4 x Paperback copies of The Phoenix Project
-2 x Hardback copies of Continuous Delivery
+1. 4 x Paperback copies of The Phoenix Project
+2. 2 x Hardback copies of Continuous Delivery
 
 They will be mailed to the winners.
 
 ## What are you looking for and scoring on?
 So the important things to us are:
-1. Collaboration on coding - discussion of what you're doing, coordination, taking feedback and contributing code
-2. Use of GitHub features - we want you to show that you're learning Source Control and taking it seriously
-3. Good code practices - we are looking for code that is shareable, not something that someone will inherit and curse your use of Aliases and so on! Make it understandable to everyone else and you're good to go
-4. Pester Tests - this is actually optional but you get great favouritism if you create tests! Admittedly, Pester is not straightforward if you are not used to writing tests but you will not regret mastering the concepts, it is so valuable in DevOps.
+* Collaboration on coding - discussion of what you're doing, coordination, taking feedback and contributing code
+* Use of GitHub features - we want you to show that you're learning Source Control and taking it seriously
+* Good code practices - we are looking for code that is shareable, not something that someone will inherit and curse your use of Aliases and so on! Make it understandable to everyone else and you're good to go
+* Pester Tests - this is actually optional but you get great favouritism if you create tests! Admittedly, Pester is not straightforward if you are not used to writing tests but you will not regret mastering the concepts, it is so valuable in DevOps.
 
 ## So when does the contest close?
-November 20th.
+November 30th.
 
 ## What learning resources can I use?
-To be posted
+* **Clean Code presentation by Benjamin Hodge** - Link to be posted
+* **Don't get lost in Code - PoshBreakfast session** - [http://poshbreakfast.com/?p=34](http://poshbreakfast.com/?p=34)
+* **Pester Session by Deepak Dhami**  - Link to be posted
+* **GitHub Session by Matt Hitchcock** - Link to be posted
+* **GitHub Beginners Guide Blog Post** - [http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1](http://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1)
+* **GitHub Beginners Guide** - [https://guides.github.com/activities/hello-world/](https://guides.github.com/activities/hello-world/)
+
 
 That's all folks! We open this challenge on 10th October 2015. Happy coding and look forward to collaborating with you!!
