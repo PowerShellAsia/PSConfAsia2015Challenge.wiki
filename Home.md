@@ -25,8 +25,8 @@ You can add as many features as you want, you can make one update or multiple up
 
 ## What can I win?
 We have:
-1. 4 x Paperback copies of The Phoenix Project
-2. 2 x Hardback copies of Continuous Delivery
+* 4 x Paperback copies of The Phoenix Project
+* 2 x Hardback copies of Continuous Delivery
 
 They will be mailed to the winners.
 
